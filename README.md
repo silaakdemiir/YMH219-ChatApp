@@ -46,7 +46,6 @@ Sunucuya bağlanılamadığında verilen hata:
 - Mesajlar şifrelenmez ve kaydedilmez, sadece ekranda gösterilir.
 - Sunucu tarafında thread'lerin arayüze yazabilmesi için `CheckForIllegalCrossThreadCalls = false` kullandım. Bu basit bir çözüm, daha doğru yöntem `Invoke` kullanmaktır.
 - Özel mesaj ve oda özelliği yok, mesajlar herkese gider.
-- Antivirüs programım ilk derlemede `ChatClient.exe` dosyasını yanlışlıkla engelledi, uygulamayı `dotnet ChatClient.dll` komutuyla çalıştırarak test ettim.
 
 ## Öğrenci
 Sıla Akdemir - 260541319

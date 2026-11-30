@@ -1,6 +1,6 @@
 # YMH219-ChatApp
 
-Bu proje, Nesne Tabanlı Programlama dersi için hazırladığım istemci-sunucu sohbet uygulamasıdır. Çözümde iki Windows Forms projesi var: `ChatServer` (sunucu) ve `ChatClient` (istemci). İstemciler sunucuya bir kullanıcı adıyla bağlanır, gönderilen mesajlar sunucu üzerinden bağlı herkese iletilir.
+Bu proje,istemci-sunucu sohbet uygulamasıdır. Çözümde iki Windows Forms projesi var: `ChatServer` (sunucu) ve `ChatClient` (istemci). İstemciler sunucuya bir kullanıcı adıyla bağlanır, gönderilen mesajlar sunucu üzerinden bağlı herkese iletilir.
 
 ## Kullanılan Teknolojiler
 - C# ve .NET (Windows Forms)

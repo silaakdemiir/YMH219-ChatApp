@@ -30,11 +30,11 @@ Bu proje,istemci-sunucu sohbet uygulamasıdır. Çözümde iki Windows Forms pro
 - Sunucu kapalıysa ya da bağlantı koparsa uygulama kapanmaz, kullanıcıya mesaj gösterir.
 
 ## Ekran Görüntüleri
-Bağlantı ve mesajlaşma:
+Uygulamanın ilk açılış hali:
 
 ![Mesajlaşma](screenshots/ekran1.png)
 
-Uygulamaların ilk açılış hâli:
+Bağlantı ve mesajlaşma:
 
 ![Başlangıç](screenshots/ekran2.png)
 
